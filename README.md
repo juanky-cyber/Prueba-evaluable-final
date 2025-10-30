@@ -12,3 +12,8 @@ Está compuesto por dos partes principales:
 1. El backend se ejecuta en Java y responde peticiones HTTP con información de mascotas.
 2. El frontend, hecho en PHP, solicita los datos al backend y los muestra en una tabla en una página web.
 
+## Primer paso hacer un git clone del repositorio Pets-app
+## Segundo creamos los application-propertios de local y neon dentro de resources
+## Tercero creamos el dockerfile y los docker-compose de neon y local 
+## Cuarto intento montarlo, algo falla, seguimos investigando 
+## tras 1 hora probando cosas no lo consigo, no se me levanta, juro que es la primera vez que me pasa
